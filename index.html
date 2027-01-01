@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>한스고시텔 객실 현황 (빈방 / 월세 / 주차)</title>
+<meta name="description" content="한스고시텔 현재 빈방은 2개입니다. 301호(월세 360,000원), 329호(월세 390,000원). 퇴실 예정인 방은 324호(2027-01-03 퇴실예정), 312호(2027-01-22 퇴실예정), 315호(2027-01-27 퇴실예정), 322호(2027-02-04 퇴실예정), 323호(2027-03-08 퇴실예정)입니다. 전체 37개 호실 중 35개가 사용 중입니다. 월세는 260,000원 ~ 390,000원이며 주차비는 포함되어 있지 않습니다. 주차는 총 2자리인데 현재 2자리 모두 사용 중이라 지금은 주차가 불가능합니다. 주차비는 월 40,000원입니다.">
+<style>
+  :root { --bg:#fff; --fg:#14161a; --mut:#5f6570; --line:#e3e6ea; --card:#f7f8fa;
+          --v:#1f8a4c; --l:#b9770e; --o:#5f6570; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#14161a; --fg:#e9ecf1; --mut:#9aa2ae; --line:#2b2f36; --card:#1b1e24;
+            --v:#4ade80; --l:#fbbf24; --o:#9aa2ae; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:20px 16px 56px; background:var(--bg); color:var(--fg);
+         font:16px/1.6 -apple-system,"Segoe UI","Malgun Gothic",sans-serif; }
+  main { max-width:860px; margin:0 auto; }
+  h1 { font-size:24px; margin:0 0 4px; }
+  h2 { font-size:18px; margin:32px 0 10px; padding-top:18px; border-top:1px solid var(--line); }
+  .asof { color:var(--mut); font-size:14px; margin:0 0 20px; }
+  .sum { background:var(--card); border:1px solid var(--line); border-radius:10px;
+         padding:14px 16px; margin:0 0 8px; }
+  .stats { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 0; list-style:none; padding:0; }
+  .stats li { background:var(--card); border:1px solid var(--line); border-radius:8px;
+              padding:8px 14px; font-size:14px; }
+  .stats b { font-size:20px; display:block; }
+  table { border-collapse:collapse; width:100%; font-size:15px; }
+  th,td { text-align:left; padding:9px 10px; border-bottom:1px solid var(--line); }
+  th { color:var(--mut); font-weight:600; font-size:13px; }
+  .s { font-weight:600; } .s.v { color:var(--v); } .s.l { color:var(--l); }
+  .s.o { color:var(--o); font-weight:400; }
+  .none { color:var(--mut); }
+  footer { margin-top:36px; color:var(--mut); font-size:13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>한스고시텔 객실 현황</h1>
+  <p class="asof">기준일 2027-01-01 · 갱신 2027-01-01 17:42</p>
+
+  <p class="sum">한스고시텔 현재 빈방은 2개입니다. 301호(월세 360,000원), 329호(월세 390,000원). 퇴실 예정인 방은 324호(2027-01-03 퇴실예정), 312호(2027-01-22 퇴실예정), 315호(2027-01-27 퇴실예정), 322호(2027-02-04 퇴실예정), 323호(2027-03-08 퇴실예정)입니다. 전체 37개 호실 중 35개가 사용 중입니다. 월세는 260,000원 ~ 390,000원이며 주차비는 포함되어 있지 않습니다. 주차는 총 2자리인데 현재 2자리 모두 사용 중이라 지금은 주차가 불가능합니다. 주차비는 월 40,000원입니다.</p>
+  <ul class="stats">
+    <li><b>37</b>전체 호실</li>
+    <li><b>2</b>빈방</li>
+    <li><b>30</b>입실중</li>
+    <li><b>5</b>퇴실예정</li>
+    <li><b>0</b>주차 가능 (총 2)</li>
+  </ul>
+
+  <h2>빈방</h2>
+  <table><thead><tr><th>호실</th><th>월세</th><th>보증금</th><th>비고</th></tr></thead><tbody><tr><td>301호</td><td>360,000원</td><td>100,000원</td><td>직전 입실자 기준 참고가</td></tr><tr><td>329호</td><td>390,000원</td><td>100,000원</td><td>직전 입실자 기준 참고가</td></tr></tbody></table>
+
+  <h2>퇴실 예정</h2>
+  <table><thead><tr><th>호실</th><th>퇴실예정일</th><th>월세</th><th>보증금</th></tr></thead><tbody><tr><td>324호</td><td>2027-01-03</td><td>380,000원</td><td>100,000원</td></tr><tr><td>312호</td><td>2027-01-22</td><td>320,000원</td><td>100,000원</td></tr><tr><td>315호</td><td>2027-01-27</td><td>330,000원</td><td>100,000원</td></tr><tr><td>322호</td><td>2027-02-04</td><td>330,000원</td><td>100,000원</td></tr><tr><td>323호</td><td>2027-03-08</td><td>320,000원</td><td>100,000원</td></tr></tbody></table>
+
+  <h2>주차</h2>
+  <p>주차는 총 2자리인데 현재 2자리 모두 사용 중이라 지금은 주차가 불가능합니다. 주차비는 월 40,000원입니다.</p>
+  <p>표에 적힌 월세에는 주차비가 들어있지 않습니다.
+     주차를 함께 이용하시면 월 40,000원이 더해집니다.</p>
+
+  <h2>전체 호실</h2>
+  <table><thead><tr><th>호실</th><th>상태</th><th>월세</th><th>보증금</th><th>주차</th><th>퇴실예정일</th></tr></thead><tbody><tr><td>301호</td><td><span class="s v">빈방</span></td><td>360,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>302호</td><td><span class="s o">입실중</span></td><td>350,000원</td><td>100,000원</td><td>이용중</td><td></td></tr><tr><td>303호</td><td><span class="s o">입실중</span></td><td>350,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>304호</td><td><span class="s o">입실중</span></td><td>320,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>305호</td><td><span class="s o">입실중</span></td><td>280,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>306호</td><td><span class="s o">입실중</span></td><td>290,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>307호</td><td><span class="s o">입실중</span></td><td>280,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>308호</td><td><span class="s o">입실중</span></td><td>330,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>309호</td><td><span class="s o">입실중</span></td><td>290,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>310호</td><td><span class="s o">입실중</span></td><td>280,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>311호</td><td><span class="s o">입실중</span></td><td>280,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>312호</td><td><span class="s l">퇴실예정</span></td><td>320,000원</td><td>100,000원</td><td></td><td>2027-01-22</td></tr><tr><td>313호</td><td><span class="s o">입실중</span></td><td>350,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>314호</td><td><span class="s o">입실중</span></td><td>350,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>315호</td><td><span class="s l">퇴실예정</span></td><td>330,000원</td><td>100,000원</td><td></td><td>2027-01-27</td></tr><tr><td>316호</td><td><span class="s o">입실중</span></td><td>280,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>317호</td><td><span class="s o">입실중</span></td><td>260,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>318호</td><td><span class="s o">입실중</span></td><td>260,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>319호</td><td><span class="s o">입실중</span></td><td>320,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>320호</td><td><span class="s o">입실중</span></td><td>310,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>321호</td><td><span class="s o">입실중</span></td><td>280,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>322호</td><td><span class="s l">퇴실예정</span></td><td>330,000원</td><td>100,000원</td><td></td><td>2027-02-04</td></tr><tr><td>323호</td><td><span class="s l">퇴실예정</span></td><td>320,000원</td><td>100,000원</td><td></td><td>2027-03-08</td></tr><tr><td>324호</td><td><span class="s l">퇴실예정</span></td><td>380,000원</td><td>100,000원</td><td>이용중</td><td>2027-01-03</td></tr><tr><td>325호</td><td><span class="s o">입실중</span></td><td>300,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>326호</td><td><span class="s o">입실중</span></td><td>300,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>327호</td><td><span class="s o">입실중</span></td><td>280,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>328호</td><td><span class="s o">입실중</span></td><td>350,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>329호</td><td><span class="s v">빈방</span></td><td>390,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>330호</td><td><span class="s o">입실중</span></td><td>310,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>331호</td><td><span class="s o">입실중</span></td><td>320,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>332호</td><td><span class="s o">입실중</span></td><td>320,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>333호</td><td><span class="s o">입실중</span></td><td>280,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>334호</td><td><span class="s o">입실중</span></td><td>280,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>335호</td><td><span class="s o">입실중</span></td><td>300,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>336호</td><td><span class="s o">입실중</span></td><td>280,000원</td><td>100,000원</td><td></td><td></td></tr><tr><td>337호</td><td><span class="s o">입실중</span></td><td>330,000원</td><td>100,000원</td><td></td><td></td></tr></tbody></table>
+
+  <footer>
+    <p>월세·보증금은 호실별 금액이며 관리비는 별도 문의입니다.
+       빈방의 금액은 직전 입실자 기준 참고가일 수 있습니다.</p>
+    <p>이 페이지에는 입실자의 이름·연락처 등 개인정보가 포함되어 있지 않습니다.</p>
+  </footer>
+</main>
+</body>
+</html>
